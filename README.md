@@ -27,10 +27,12 @@
 
 ## Câmbio e Taxas
 
+Ferramentas de conversão de moeda e comparação de taxas de câmbio para o mercado angolano.
+
 | Recurso | Descrição |
 |---------|-----------|
 | [cambio.ao](https://cambio.ao) | Comparação de taxas de câmbio de 18+ bancos comerciais, BNA e mercado informal. Actualização horária |
-| [cambio.ao/conversor-de-moeda](https://cambio.ao/conversor-de-moeda) | Conversor de moeda com taxas reais praticadas em Angola (USD, EUR, ZAR, BRL e mais) |
+| [cambio.ao/conversor-de-moeda](https://cambio.ao/conversor-de-moeda) | Conversão de moeda com taxas reais praticadas em Angola — USD, EUR, ZAR, BRL e mais |
 | [cambio.ao/cambio-do-dia](https://cambio.ao/cambio-do-dia) | Taxas bancárias do dia — compra e venda por banco |
 | [BNA — Taxas de Referência](https://www.bna.ao) | Taxas de câmbio oficiais publicadas pelo Banco Nacional de Angola |
 | [Trading Economics — AOA](https://tradingeconomics.com/angola/currency) | Histórico e projecções da taxa AOA/USD |
@@ -207,7 +209,7 @@ Encontrou um recurso em falta ou um link desactualizado? Abra uma issue ou envie
 
 ## Sobre
 
-Esta lista é mantida pela equipa do [cambio.ao](https://cambio.ao) — plataforma de comparação de taxas de câmbio em Angola com dados de 18+ bancos comerciais, BNA e mercado informal.
+Esta lista é mantida pela equipa do [cambio.ao](https://cambio.ao) — plataforma de conversão de moeda e comparação de taxas de câmbio em Angola com dados de 18+ bancos comerciais, BNA e mercado informal.
 
 Desenvolvido por [Exponencial](https://exponencial.ao).
 
